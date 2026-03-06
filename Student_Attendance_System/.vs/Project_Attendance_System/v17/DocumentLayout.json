@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__BCA_SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.user.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__BCA_SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.Teacher.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Subject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|e:\\bca\\sem-5\\project\\project_attendance_system\\files\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:files\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.user.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\addstud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Update_Subject_Details.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Update_Subject_Details.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Admin_Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Subject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\addstud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Menubar_Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Menubar_Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Student.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Teacher.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Teacher.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Manage_Student.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Admin_Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Home_Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E4F8108D-9A42-4A84-8523-9D7941DD7AFC}|Project_Attendance_System.csproj|solutionrelative:Files\\Home_Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.user [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__BCA_SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.user.sql",
+              "ToolTip": "dbo.user [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-05T10:59:49.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Teacher [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__BCA_SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.Teacher.sql",
+              "ToolTip": "dbo.Teacher [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-05T10:59:40.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Login.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Login.aspx.cs",
+              "RelativeToolTip": "Files\\Login.aspx.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwBUAAABlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T10:50:14.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Login.aspx",
+              "RelativeDocumentMoniker": "Files\\Login.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Login.aspx",
+              "RelativeToolTip": "Files\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-18T03:02:22.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.user [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/E__SEM_5_PROJECT_PROJECT_ATTENDANCE_SYSTEM_APP_DATA_ATTENDANCE_SYSTEM.MDF/True/SqlTable/dbo.user.sql",
+              "ToolTip": "dbo.user [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-03-27T16:24:51.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Manage_Subject.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Manage_Subject.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx.cs",
+              "RelativeToolTip": "Files\\Manage_Subject.aspx.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAYwDIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T16:20:24.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "addstud.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\addstud.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx.cs",
+              "RelativeToolTip": "Files\\addstud.aspx.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABYAAADEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T16:18:21.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Update_Subject_Details.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Update_Subject_Details.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx.cs",
+              "RelativeToolTip": "Files\\Update_Subject_Details.aspx.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABwAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T16:14:42.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Update_Subject_Details.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx",
+              "RelativeDocumentMoniker": "Files\\Update_Subject_Details.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Update_Subject_Details.aspx",
+              "RelativeToolTip": "Files\\Update_Subject_Details.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-27T16:13:14.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin_Login.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx",
+              "RelativeDocumentMoniker": "Files\\Admin_Login.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx",
+              "RelativeToolTip": "Files\\Admin_Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-18T09:29:50.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Manage_Subject.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx",
+              "RelativeDocumentMoniker": "Files\\Manage_Subject.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Subject.aspx",
+              "RelativeToolTip": "Files\\Manage_Subject.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-26T17:16:39.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "addstud.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx",
+              "RelativeDocumentMoniker": "Files\\addstud.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\addstud.aspx",
+              "RelativeToolTip": "Files\\addstud.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-26T16:57:34.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Menubar_Admin.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Menubar_Admin.aspx",
+              "RelativeDocumentMoniker": "Files\\Menubar_Admin.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Menubar_Admin.aspx",
+              "RelativeToolTip": "Files\\Menubar_Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-26T16:56:33.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Manage_Student.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Manage_Student.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx.cs",
+              "RelativeToolTip": "Files\\Manage_Student.aspx.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBQwE0AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T06:33:50.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Manage_Teacher.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Manage_Teacher.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx.cs",
+              "RelativeToolTip": "Files\\Manage_Teacher.aspx.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAYwDgAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T10:15:29.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Manage_Teacher.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx",
+              "RelativeDocumentMoniker": "Files\\Manage_Teacher.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Teacher.aspx",
+              "RelativeToolTip": "Files\\Manage_Teacher.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-18T10:14:56.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Manage_Student.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx",
+              "RelativeDocumentMoniker": "Files\\Manage_Student.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Manage_Student.aspx",
+              "RelativeToolTip": "Files\\Manage_Student.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-19T06:33:38.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Admin_Login.aspx.cs",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx.cs",
+              "RelativeDocumentMoniker": "Files\\Admin_Login.aspx.cs",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Admin_Login.aspx.cs",
+              "RelativeToolTip": "Files\\Admin_Login.aspx.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAgwDUAAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T09:31:23.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Home_Admin.aspx",
+              "DocumentMoniker": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Home_Admin.aspx",
+              "RelativeDocumentMoniker": "Files\\Home_Admin.aspx",
+              "ToolTip": "E:\\BCA\\SEM-5\\Project\\Project_Attendance_System\\Files\\Home_Admin.aspx",
+              "RelativeToolTip": "Files\\Home_Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-03T15:56:29.753Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
