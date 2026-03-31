@@ -4,16 +4,14 @@ A **web-based Student Attendance Management System** developed as a Bachelor's P
 
 The system automates the process of recording, managing, and analyzing student attendance. It replaces traditional manual attendance registers with a digital solution that improves efficiency, accuracy, and data management.
 
----
-
+-----------------------------------------------------------------------------
 # 📌 Project Overview
 
 Managing attendance manually is time-consuming and prone to errors.  
 This system provides a **secure and efficient platform** for managing student attendance digitally.
 
 The system allows faculty members and administrators to manage students, track attendance records, generate reports, and analyze attendance data easily.
-
----
+-----------------------------------------------------------------------------
 
 # 🚀 Technologies Used
 
@@ -28,7 +26,7 @@ The system allows faculty members and administrators to manage students, track a
 ## Database
 - Microsoft SQL Server
 
----
+---------------------------------------------------------------------------------
 
 # ✨ System Modules
 
@@ -61,7 +59,7 @@ The system allows faculty members and administrators to manage students, track a
 - Display attendance percentage
 - Highlight students with attendance below 50%
 
----
+---------------------------------------------------------------------------------------------
 
 ## 👨‍💼 Admin Modules
 
@@ -86,7 +84,7 @@ Secure login system for administrators.
 - Generate attendance reports
 - Export reports as PDF
 
----
+-------------------------------------------------------------------------------------------
 
 # 🗄 Database Structure
 
@@ -99,7 +97,7 @@ The system uses **Microsoft SQL Server** with the following main tables:
 
 These tables store authentication data, student details, and attendance records.
 
----
+----------------------------------------------------------------------------------------------
 
 # 📊 Key Features
 
@@ -111,7 +109,7 @@ These tables store authentication data, student details, and attendance records.
 ✔ PDF report generation  
 ✔ User-friendly interface  
 
----
+-------------------------------------------------------------------------------------------------
 
 # 🖥 System Screenshots
 
@@ -125,7 +123,7 @@ Take Attendance Page
 Attendance Query Page  
 Attendance Report Page
 
----
+---------------------------------------------------------------------------------------------------
 
 # 🎯 Project Objectives
 
@@ -135,7 +133,7 @@ Attendance Report Page
 - Provide quick access to attendance reports
 - Enable efficient student attendance management
 
----
+------------------------------------------------------------------------------------------------
 
 # ⚠ Limitations
 
@@ -143,7 +141,7 @@ Attendance Report Page
 - Software bugs or hardware issues may affect performance
 - Data security must be maintained properly
 
----
+--------------------------------------------------------------------------------------------------
 
 # 👨‍💻 Author
 
@@ -152,6 +150,6 @@ Bachelor of Computer Applications (BCA)
 S.G.M. English Medium College of Commerce and Management  
 CVM University
 
----
+----------------------------------------------------------------------------------------------------
 
 ⭐ If you found this project useful, feel free to star the repository.
