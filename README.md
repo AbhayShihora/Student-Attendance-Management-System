@@ -98,7 +98,10 @@ The system uses **Microsoft SQL Server** with the following main tables:
 These tables store authentication data, student details, and attendance records.
 
 ----------------------------------------------------------------------------------------------
+## 📸Scrennshort
 
+
+----------------------------------------------------------------------------------------------
 # 📊 Key Features
 
 ✔ Secure login authentication  
