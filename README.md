@@ -100,6 +100,7 @@ These tables store authentication data, student details, and attendance records.
 ----------------------------------------------------------------------------------------------
 ## 📸Scrennshort
 
+[SAMS_IMAGES.pdf](https://github.com/user-attachments/files/26654121/SAMS_IMAGES.pdf)
 
 ----------------------------------------------------------------------------------------------
 # 📊 Key Features
